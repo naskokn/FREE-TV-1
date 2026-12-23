@@ -37,6 +37,8 @@ http://213.91.179.28:8000/play/a0cl
 https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
 #EXTINF:-1 group-title="BULGARIA",|BG| Kanal 0
 https://old.rn-tv.com/k0/stream.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| KIS 13
+http://live.kiss13.net:1935/Kiss13_HD/myStream/playlist.m3u8
 #EXTINF:-1 group-title="BULGARIA",|BG| Light Channel
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 group-title="BULGARIA",|BG| Live 7 TV
