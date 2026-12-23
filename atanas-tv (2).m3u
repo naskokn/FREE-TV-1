@@ -1,0 +1,657 @@
+#EXTM3U
+#PLAYLIST:Atanas TV
+
+#EXTINF:-1 group-title="BULGARIA",- BULGARIA -
+http://127.0.0.1/
+#EXTINF:-1 group-title="BULGARIA",|BG| Agro TV
+https://restr2.bgtv.bg/agro/hls/agro.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Bloomberg TV Bulgaria
+http://213.91.179.28:8000/play/a04m
+#EXTINF:-1 group-title="BULGARIA",|BG| BNT 1
+https://shift03.isp.bg/BNT1_HD/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| BNT 2
+http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| BNT 3
+https://shift03.isp.bg/BNT3_HD/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| BNT 4
+http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| BOX TV
+http://213.91.179.28:8000/play/a0an
+#EXTINF:-1 group-title="BULGARIA",|BG| Bulgaria 24
+https://shift03.isp.bg/BNT2_HD/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Bulgaria On Air
+http://213.91.179.28:8000/play/a05x
+#EXTINF:-1 group-title="BULGARIA",|BG| City TV
+https://tv.city.bg/play/tshls/citytv/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Code Fashion TV
+https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Code Health TV
+https://cdn2.invivo.bg/codehealth_test/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| DSTV
+http://46.249.95.140:8081/hls/data.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Euronews Bulgaria
+http://213.91.179.28:8000/play/a05e
+#EXTINF:-1 group-title="BULGARIA",|BG| Hit Mix Music
+http://213.91.179.28:8000/play/a0cl
+#EXTINF:-1 group-title="BULGARIA",|BG| Hope Channel Bulgaria
+https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Kanal 0
+https://old.rn-tv.com/k0/stream.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Light Channel
+https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Live 7 TV
+https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Magic TV
+https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Nostalgia
+http://213.91.179.28:8000/play/a03q
+#EXTINF:-1 group-title="BULGARIA",|BG| Nova News
+http://213.91.179.28:8000/play/a063
+#EXTINF:-1 group-title="BULGARIA",|BG| Plovdiv Orthodox TV
+http://78.130.149.196:1935/live/pptv.stream/playlist.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| RMTV
+https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| The Voice
+https://bss1.neterra.tv/thevoice/thevoice.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| This is Bulgaria HD
+https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Tiankov Folk
+https://streamer103.neterra.tv/tiankov-folk/live.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Tiankov Orient Folk
+https://streamer103.neterra.tv/tiankov-orient/live.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Travel TV
+https://streamer103.neterra.tv/travel/live.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| TV Shumen
+http://109.104.223.124/hls/stream1.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| TV Spravedliva Bulgariya
+https://tv.tvsb.bg/112.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| TV Zagora
+http://zagoratv.ddns.net:8080/tvzagora.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| TV1
+https://tv1.cloudcdn.bg/temp/livestream.m3u8
+#EXTINF:-1 group-title="BOSNA I HERCEGOVINA",- BOSNA I HERCEGOVINA -
+http://127.0.0.1/
+#EXTINF:-1 group-title="BOSNA I HERCEGOVINA",|BIH| Maria+Vision Medjugorje
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiasette/playlist.m3u8
+#EXTINF:-1 group-title="BOSNA I HERCEGOVINA",|BIH| N1 Bosna i Hercegovina
+https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1bos&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
+#EXTINF:-1 group-title="BOSNA I HERCEGOVINA",|BIH| RTV HB
+https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
+#EXTINF:-1 group-title="BOSNA I HERCEGOVINA",|BIH| Super TV (Bosnia and Herzegovina)
+https://mirtv.club/live/mirtv/index.m3u8
+#EXTINF:-1 group-title="BOSNA I HERCEGOVINA",|BIH| Televizija 5
+https://balkanmedia.dynu.net/hls/tv5web.m3u8
+#EXTINF:-1 group-title="BOSNA I HERCEGOVINA",|BIH| RTRS plus
+https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",- SEVERNA MAKEDONIJA -
+http://127.0.0.1/
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Folk Club TV
+http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| INTV
+http://tv1.intv.mk:1935/live/intv/index.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Kanal 5
+https://teve.mk/tvstanici/2/playlist.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Kanal 8
+https://tv.kanal8.mk/live/kanal8.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Sitel
+https://teve.mk/tvstanici/s1/playlist.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Sky Folk
+https://skyfolk.mk/live.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Sky Folk
+https://eu.live.skyfolk.mk/live.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| TV 21
+https://t2.tvmak.com/tv/TV21MK.m3u8?QScgsh2FfM
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Наша ТВ
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Орбис
+http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Телевизија Здравкин
+http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8
+#EXTINF:-1 group-title="SEVERNA MAKEDONIJA",|MK| Хуго 2
+http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
+#EXTINF:-1 group-title="SRBIJA",- SRBIJA -
+http://127.0.0.1/
+#EXTINF:-1 group-title="SRBIJA",|RS| Belle Amie
+http://93.86.254.37:52935/live/web/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Blic TV
+https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| IDJ TV
+https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd&player=m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| IDJTV
+https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
+#EXTINF:-1 group-title="SRBIJA",|RS| Kitchen TV
+http://213.91.179.28:8000/play/a03n
+#EXTINF:-1 group-title="SRBIJA",|RS| KTV (Serbia)
+https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Kurir TV
+https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Nova (Serbia)
+https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
+#EXTINF:-1 group-title="SRBIJA",|RS| Novosadska TV
+https://live.novosadska.tv/hls/mystream.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Radio Hit FM TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Radio Karolina TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Radio Lola TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| RTG int.
+http://213.91.179.28:8000/play/a0bw
+#EXTINF:-1 group-title="SRBIJA",|RS| RTS 1
+https://webtvstream.bhtelecom.ba/rts1.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| RTS 2
+https://webtvstream.bhtelecom.ba/rts2.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| RTS 2 (вариант Б)
+https://webtvstream.bhtelecom.ba/hls9/rts2_1200.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| RTS Svet
+https://webtvstream.bhtelecom.ba/rts_svet.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| RTV 1 (Serbia)
+http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| RTV 2
+http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| RTV Novi Pazar
+https://tv.rtvnp.rs/stream.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Sandzak TV
+https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| SOS Kanal Plus
+https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| SOS Kanal Plus (вариант А)
+https://edge-rs-01.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| SOS Kanal Plus (вариант Б)
+https://edge-rs-03.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TDI Radio TV
+https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Arta
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV AS (Serbia)
+https://stream.toobimedia.org/public/assabac.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Duga+
+http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Hram
+https://vod1.laki.eu/live/hram/index.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Jefimija
+https://live.jefimija.eu/hls/stream.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Kragujevac
+https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Kragujevac (вариант А)
+https://edge-rs-01.maksnet.tv/rtvkg/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Kragujevac (вариант Б)
+https://edge-rs-04.maksnet.tv/rtvkg/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Pi Kanal
+https://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Pirot
+https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Pirot (вариант А)
+https://edge-rs-03.maksnet.tv/tvpirot/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Pirot (вариант Б)
+https://edge-rs-04.maksnet.tv/tvpirot/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| ZICO TV
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| RTV Bap
+https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Sci Fi
+https://webtvstream.bhtelecom.ba/sci-fi.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Pannon TV
+https://stream.nmih.hu:4102/live.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| TV Panon
+https://stream2.nmih.hu:4102/live.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| AXN Spin
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
+#EXTINF:-1 group-title="SRBIJA",|RS| Kohavision
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
+#EXTINF:-1 group-title="HRVATSKA",- HRVATSKA -
+http://127.0.0.1/
+#EXTINF:-1 group-title="HRVATSKA",|HR| Bravo! Kids TV
+https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| CMC TV
+https://stream.cmctv.hr:49998/cmc/live.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| Diadora TV
+https://diadoratv.stream/live/diadora/playlist.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| HRT 1
+https://webtvstream.bhtelecom.ba/hrt1.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| HRT 2
+https://webtvstream.bhtelecom.ba/hrt2.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| HRT 3
+https://webtvstream.bhtelecom.ba/hrt3.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| HRT 4
+https://www.youtube.com/@HRT_vijesti/live
+#EXTINF:-1 group-title="HRVATSKA",|HR| Klape i Tambure TV
+https://stream.cmctv.hr:49998/kit/live.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| Libertas TV
+https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| N1 Hrvatska
+https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| Osječka televizija (OSTV)
+https://live.osjecka.com/live/index.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| Plava Vinkovačka
+https://edge2.livebroadcastsolutions.com/hls/stream.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| SBTV
+https://live.leveex.hr/hls/live.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| Shift TV
+https://hls.shift.tv/live/shifttv/playlist.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| Televizija Slavonije i Baranje (STV)
+http://89.201.163.244:8080/hls/hdmi.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| TV Jadran
+https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
+#EXTINF:-1 group-title="HRVATSKA",|HR| TV Nova
+https://stream.agatin.hr:3727/live/tvnovalive.m3u8
+#EXTINF:-1 group-title="CRNA GORA",- CRNA GORA -
+http://127.0.0.1/
+#EXTINF:-1 group-title="CRNA GORA",|ME| TV Niksic
+https://tv.rtv-niksic.me/hls/stream.m3u8
+#EXTINF:-1 group-title="CRNA GORA",|ME| TV Teuta
+http://143.244.204.5/tvteuta/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="CRNA GORA",|ME| TVCG MNE
+https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
+#EXTINF:-1 group-title="SLOVENIJA",- SLOVENIJA -
+http://127.0.0.1/
+#EXTINF:-1 group-title="SLOVENIJA",|SI| TV SLO 1
+https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8
+#EXTINF:-1 group-title="SLOVENIJA",|SI| TV SLO 2
+https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",- SPORT -
+http://127.0.0.1/
+#EXTINF:-1 group-title="SPORT",Австрия | ORF Sport+
+https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
+#EXTINF:-1 group-title="SPORT",Англия | MUTV (720p)
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+#EXTINF:-1 group-title="SPORT",Аржентина | America Sports (1080p)
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
+#EXTINF:-1 group-title="SPORT",Аржентина | Canal Showsport (720p)
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 group-title="SPORT",Аржентина | ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+#EXTINF:-1 group-title="SPORT",Аржентина | TNT Sports Premium ArgentinaHD (1080p)
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 group-title="SPORT",Аржентина | TyC Sports (1080p)
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Бангладеш | T Sports 7 (240p)
+https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Бахрейн | Bahrain Sports 1 (720p) [Not 24/7]
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Бахрейн | Bahrain Sports 2 (720p) [Not 24/7]
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Беларус | Belarus-5 (1080p) [Not 24/7]
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Боливия | DT Play (720p)
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Боливия | Entel Gol+ (1080p)
+http://186.33.57.100:8000/play/a2il/index.m3u8
+#EXTINF:-1 group-title="SPORT",Боливия | Tigo Sports (Bolivia) (1080p)
+http://186.33.57.100:8000/play/a27r/index.m3u8
+#EXTINF:-1 group-title="SPORT",Бразилия | Pluto TV Esportes
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+#EXTINF:-1 group-title="SPORT",Венецуела | AS3 Sport TV (1080p)
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 group-title="SPORT",Виетнам | HTV Sports (1080p)
+https://dethich.pw/htvthethao/index.m3u8
+#EXTINF:-1 group-title="SPORT",Виетнам | VTV6 (720p)
+https://dethich.pw/vtv6/index.m3u8
+#EXTINF:-1 group-title="SPORT",Германия | Sport1 (Germany) (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Грузия | Setanta Sports 3 (1080p)
+http://85.117.61.84/setanta3/index.m3u8
+#EXTINF:-1 group-title="SPORT",Грузия | Setanta Sports+ Georgia (1080p)
+http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1 group-title="SPORT",Дания | Brondby TV
+https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
+#EXTINF:-1 group-title="SPORT",Доминиканска република | CDN Deportes
+https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
+#EXTINF:-1 group-title="SPORT",Европа | Eurovision Sport (1080p)
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Египет | ON Sports+ (720p)
+http://antm.dynu.net:14285/rtp/232.84.1.220:9294
+#EXTINF:-1 group-title="SPORT",Еквадор | El Canal del Futbol (576p)
+http://186.33.57.100:8000/play/a2bk/index.m3u8
+#EXTINF:-1 group-title="SPORT",Израел | 5Gold (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Израел | 5Live (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Израел | 5Max (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Израел | 5Plus (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Израел | 5Sport
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Израел | 5Sport 4K (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Израел | 5Stars (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Израел | One 2 (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Индия | DD Sports (1080p)
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Индия | DD Sports HD (1080p)
+https://cdn.pishow.tv/ott/live/1161/master.m3u8
+#EXTINF:-1 group-title="SPORT",Ирак | Al Iraqia Sport (720p)
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 group-title="SPORT",Иран | IRIB 3 (1082p)
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
+#EXTINF:-1 group-title="SPORT",Иран | Varzesh TV (1082p)
+https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Испания | Esport3 Originals (1080p) [Not 24/7]
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 group-title="SPORT",Испания | Pluto TV Deportes
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+#EXTINF:-1 group-title="SPORT",Испания | Real Madrid TV
+http://90.163.85.113:8093/stream/26/index.m3u8
+#EXTINF:-1 group-title="SPORT",Испания | Real Madrid TV English
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#EXTINF:-1 group-title="SPORT",Испания | Real Madrid TV English HD (1080p)
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 group-title="SPORT",Испания | Teledeporte (720p) [Geo-blocked]
+https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
+#EXTINF:-1 group-title="SPORT",Италия | Inter TV (Italy) (1080p)
+https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
+#EXTINF:-1 group-title="SPORT",Италия | Milan TV (720p)
+http://team-tv.co:81/milan/index.m3u8
+#EXTINF:-1 group-title="SPORT",Италия | Radio TV Serie A
+https://tinyurl.com/RadioTVSerieA
+#EXTINF:-1 group-title="SPORT",Италия | Rai Sport (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
+#EXTINF:-1 group-title="SPORT",Италия | Sky Sport Max (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 group-title="SPORT",Италия | Sky Sport Uno (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:-1 group-title="SPORT",Италия | TR Sport (480p)
+https://livetr.teleromagna.it/mia/live/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Италия | Zona DAZN (1080p)
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
+#EXTINF:-1 group-title="SPORT",Йордания | Jordan Sport (1080p) [Geo-blocked]
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+#EXTINF:-1 group-title="SPORT",Казахстан | QazSport (480p) [Geo-blocked]
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Eight (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Five (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Four (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Nine (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass One (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Seven (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass SHOOF (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass SHOOF 2 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass SHOOF 3 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Six (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Ten (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Three (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | Alkass Two (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports 1 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports 2 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports 3 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports 4 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports 5 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports 6 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports 7 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports 8 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports English 1 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports English 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 1 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 2 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 3 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 4 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 5 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 6 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 7 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 8 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Катар | beIN Sports Xtra 9 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Китай | CCTV-5+ (1080p)
+https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+#EXTINF:-1 group-title="SPORT",Китай | CCTV-Storm Football (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 group-title="SPORT",Колумбия | ESPN 2 Latin America Colombia (1080p)
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+#EXTINF:-1 group-title="SPORT",Колумбия | ESPN Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:-1 group-title="SPORT",Колумбия | Win Sports (1080p)
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+#EXTINF:-1 group-title="SPORT",Колумбия | Win+ Futbol (1080p)
+http://190.61.42.218:9000/play/a01s/index.m3u8
+#EXTINF:-1 group-title="SPORT",Коста Рика | FUTV
+http://186.33.57.100:8000/play/a179/index.m3u8
+#EXTINF:-1 group-title="SPORT",Кувейт | KTV Sport (1080p)
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:-1 group-title="SPORT",Кувейт | KTV Sport Plus (1080p)
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:-1 group-title="SPORT",Малави | Mpira TV (1080p)
+https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
+#EXTINF:-1 group-title="SPORT",Мароко | Arryadia (720p)
+http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+ French
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+ German
+https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+ Hispanic America
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+ Italy
+https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+ Portuguese
+https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+ Spain
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+ United States
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Международни | FIFA+ Women
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Мексико | Claro Sports (1080p)
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 group-title="SPORT",Мианмар | MRTV Sports [Not 24/7]
+https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
+#EXTINF:-1 group-title="SPORT",Оман | Oman Sports TV (1080p) [Not 24/7]
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+#EXTINF:-1 group-title="SPORT",Пакистан | M Sports (1080p)
+https://cdn.rabta.stream/M-Sports/index.m3u8
+#EXTINF:-1 group-title="SPORT",Парагвай | ITV Deportes (720p)
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+#EXTINF:-1 group-title="SPORT",Перу | Bicolor+ (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Перу | Bicolor+ Premium 2 (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Перу | Bicolor+ Premium 3 (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Перу | Bicolor+ Premium [Geo-blocked]
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
+#EXTINF:-1 group-title="SPORT",Полша | TVP Sport (720p)
+http://91.226.96.110:5555/tvpsport/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | AntenaPlay Events (576p) [Not 24/7]
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | AntenaSport
+https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Digi Sport 1 HD (1080p)
+http://92.83.151.161:8808/play/a041/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Digi Sport 2 (1080i)
+http://92.83.151.161:8808/play/a046/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Digi Sport 3 HD (1080i)
+http://92.83.151.161:8808/play/a048/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Digi Sport 4 (1080i)
+http://92.83.151.161:8808/play/a04d/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Prima Sport 1 (576p)
+http://91.235.165.117:8001/play/a07x/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Prima Sport 2 (576p)
+http://91.235.165.117:8001/play/a07y/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Prima Sport 3 (576p)
+http://91.235.165.117:8001/play/a07z/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Prima Sport 4 (576p)
+http://91.235.165.117:8001/play/a080/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Prima Sport 5 HD (1080i)
+http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Pro Arena
+http://91.235.165.117:8001/play/a082/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Realitatea Sportiva (720p)
+https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Sport Extra (576p)
+http://91.235.165.117:8001/play/a087/index.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | Sport Total FM
+https://livesptfm.com/SPTFM/Live/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Румъния | TVR Sport (1440p)
+https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Русия | Astrahan.Ru Sport
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Русия | FON TV (1080p)
+https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Русия | Match! Premier (576p)
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:-1 group-title="SPORT",Русия | Sportivnyy
+https://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 group-title="SPORT",Сан Марино | San Marino RTV Sport (720p)
+https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
+#EXTINF:-1 group-title="SPORT",Саудитска Арабия | KSA Sports 1 (1080p)
+https://m3u8-byte.alwaysdata.net/live/9.m3u8
+#EXTINF:-1 group-title="SPORT",Саудитска Арабия | KSA Sports 2 (1080p)
+https://m3u8-byte.alwaysdata.net/live/10.m3u8
+#EXTINF:-1 group-title="SPORT",Саудитска Арабия | KSA Sports 3 (1080p)
+https://m3u8-byte.alwaysdata.net/live/16.m3u8
+#EXTINF:-1 group-title="SPORT",Саудитска Арабия | KSA Sports 4 (1080p)
+https://m3u8-byte.alwaysdata.net/live/17.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | beIN SPORTS XTRA (1080p)
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | beIN SPORTS XTRA en Espanol (1080p)
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | CBS Sports Golazo Network (720p)
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | ESPN (United States) (720p) [Geo-blocked]
+http://212.5.144.156:8080/espn/index.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | ESPN 2 HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | ESPN 5 Latin America (1080p)
+http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | ESPN 6 Latin America (1080p)
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | ESPN Deportes (1080p)
+http://168.228.194.242:48002/play/a0of/index.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | Fox Deportes (720p)
+https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | Fox Sports 1 (720p)
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | FTF Sports (720p)
+https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | Fubo Sports Network (1080p)
+https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | Fubo Sports Network HD (1080p)
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1 group-title="SPORT",САЩ | Golazo Network (720p)
+https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+#EXTINF:-1 group-title="SPORT",САЩ | NBC Sports NOW (1080p)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 group-title="SPORT",Северна Корея | Sports Television (1080p) [Not 24/7]
+https://live.koryocdn.org/sports/index.m3u8
+#EXTINF:-1 group-title="SPORT",Северна Македония | M-Net Sport (720p)
+http://ares.mnet.mk/hls/mnet-sport.m3u8
+#EXTINF:-1 group-title="SPORT",Словакия | Sport (Slovakia) (1080p)
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Таджикистан | Futbol (1080p)
+http://185.121.1.163:8083/FootballHD/index.m3u8
+#EXTINF:-1 group-title="SPORT",Туркменистан | Turkmenistan Sport
+https://alpha.tv.online.tm/hls/ch004.m3u8
+#EXTINF:-1 group-title="SPORT",Турция | A Spor SD (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 group-title="SPORT",Турция | beIN Sports 1 Turk (1080p)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 group-title="SPORT",Турция | beIN Sports 2 Turk (1080p)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 group-title="SPORT",Турция | beIN Sports 3 Turk (1080p)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 group-title="SPORT",Турция | beIN Sports 4 Turk (1080p)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 group-title="SPORT",Турция | FB TV (720p)
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Турция | HTSpor TV (1080p)
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 group-title="SPORT",Турция | Tivibu Spor (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
+#EXTINF:-1 group-title="SPORT",Турция | TRT Spor Yildiz (1440p) [Geo-blocked]
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 group-title="SPORT",Унгария | Arena4
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 group-title="SPORT",Унгария | M4 Sport (1080p)
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 group-title="SPORT",Унгария | Spiler 1
+http://88.212.7.14/live/spiler1/index.m3u8
+#EXTINF:-1 group-title="SPORT",Унгария | Spiler 2
+http://88.212.7.14/live/spiler2/index.m3u8
+#EXTINF:-1 group-title="SPORT",Унгария | Sport 1 (Hungary)
+http://88.212.7.14/live/sport1_hun/index.m3u8
+#EXTINF:-1 group-title="SPORT",Унгария | Sport 2 (Hungary)
+http://88.212.7.14/live/sport2_hun/index.m3u8
+#EXTINF:-1 group-title="SPORT",Уругвай | DSports Uruguay Premium (1080p)
+http://186.33.57.100:8000/play/a2o3/index.m3u8
+#EXTINF:-1 group-title="SPORT",Уругвай | VTV Plus (1080p)
+http://186.33.57.100:8000/play/a1st/index.m3u8
+#EXTINF:-1 group-title="SPORT",Франция | Africa 24 Sport (1080p)
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 group-title="SPORT",Франция | beIN Sports 1 France (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 group-title="SPORT",Франция | beIN Sports 2 France
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
+#EXTINF:-1 group-title="SPORT",Франция | Canal+ Foot
+http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 group-title="SPORT",Франция | Canal+ Foot
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 group-title="SPORT",Франция | L'Equipe (1080p)
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 group-title="SPORT",Франция | L1 Max (1080p)
+http://190.93.224.42/LIGA-1-MAX/index.m3u8
+#EXTINF:-1 group-title="SPORT",Франция | RMC Sport 1
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 group-title="SPORT",Франция | RMC Sport 1 (1080p)
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 group-title="SPORT",Хондурас | Tigo Sports (Honduras) (1080p)
+http://186.33.57.100:8000/play/a2r7/index.m3u8
+#EXTINF:-1 group-title="SPORT",Чехия | CT Sport (720p)
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Чехия | Prima Sport Czechia
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+#EXTINF:-1 group-title="SPORT",Чехия | Sport1 (Czech Republic)
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Чехия | Sport1 (Czech Republic) HD
+http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Чехия | Sport2
+http://88.212.15.50/live/test_sport_2/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Чехия | Sport2 HD
+http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="SPORT",Швеция | TV4 Sport Live 1 (1080p)
+http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+#EXTINF:-1 group-title="SPORT",Швеция | TV4 Sport Live 2 (1080p)
+http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+#EXTINF:-1 group-title="SPORT",Швеция | TV4 Sport Live 3 (720p)
+http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+#EXTINF:-1 group-title="SPORT",Швеция | TV4 Sport Live 4 (720p)
+http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+#EXTINF:-1 group-title="SPORT",Швеция | TV4 Sportkanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
+#EXTINF:-1 group-title="SPORT",Южна Африка | W-Sport
+http://88.212.7.14/live/wsport_atk/index.m3u8
