@@ -27,6 +27,8 @@ https://tv.city.bg/play/tshls/citytv/index.m3u8
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
 #EXTINF:-1 group-title="BULGARIA",|BG| Code Health TV
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
+#EXTINF:-1 group-title="BULGARIA",|BG| Diana TV
+https://x.dnet.bg/n/888/index.m3u8?st=q8EfXJuIl5JPTyA_Hvbu3Q&e=1797991561
 #EXTINF:-1 group-title="BULGARIA",|BG| DSTV
 http://46.249.95.140:8081/hls/data.m3u8
 #EXTINF:-1 group-title="BULGARIA",|BG| Euronews Bulgaria
